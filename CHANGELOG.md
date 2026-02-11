@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.1
+
+* Fixes an issue on iOS crash when dispose the map
+
 ## 1.4.0
 
 * Flutter 3.27.1 compatibility, replace `ui.hash*` with `Object.hash*
